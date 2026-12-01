@@ -12,6 +12,6 @@ outils:
 public: 'Freelances, startups, porteurs de projet'
 featured: true
 order: 3.3
-seoTitle: 'Formation Vibe Coding applications à Casablanca | Nova Inteligencia Group'
+seoTitle: 'Formation Vibe Coding : applications | Nova Casablanca'
 seoDescription: 'Formation Vibe Coding à Casablanca : créez une application complète (formulaires, tableaux de bord, base de données) et mettez-la en ligne.'
 ---

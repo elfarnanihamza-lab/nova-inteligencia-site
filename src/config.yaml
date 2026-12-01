@@ -48,8 +48,9 @@ apps:
     category:
       isEnabled: true
       pathname: 'categorie'
+      # Pages encore presque vides (un article chacune) : hors des moteurs tant que le journal n'est pas étoffé.
       robots:
-        index: true
+        index: false
 
     tag:
       isEnabled: true

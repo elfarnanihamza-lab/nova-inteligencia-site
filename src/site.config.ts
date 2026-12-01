@@ -157,8 +157,8 @@ export const SITE_CONFIG = {
     rc: TBD,
     if: TBD,
     publicationDirector: TBD,
-    host: TBD,
-    lastUpdate: '17 octobre 2026',
+    host: 'GitHub Pages (GitHub, Inc.) pour les fichiers du site, diffusés par le réseau Cloudflare (Cloudflare, Inc.)',
+    lastUpdate: '1er décembre 2026',
   },
 };
 

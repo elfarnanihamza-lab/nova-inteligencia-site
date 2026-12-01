@@ -12,6 +12,6 @@ outils:
 public: 'Salariés, indépendants, entrepreneurs'
 featured: true
 order: 1
-seoTitle: 'Formation Claude et ChatGPT à Casablanca | Nova Inteligencia Group'
+seoTitle: 'Formation Claude et ChatGPT à Casablanca | Nova'
 seoDescription: 'Formation Claude et ChatGPT à Casablanca : prompts efficaces pour écrire, analyser et organiser votre travail, avec des cas pratiques.'
 ---

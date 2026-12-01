@@ -14,6 +14,6 @@ outils:
 public: 'Équipes, entrepreneurs, marketeurs'
 featured: true
 order: 2
-seoTitle: 'Formation agents IA et automatisation à Casablanca | Nova Inteligencia Group'
+seoTitle: 'Formation agents IA et automatisation à Casablanca | Nova'
 seoDescription: "Formation agents IA et automatisation à Casablanca avec n8n, Make et Claude : automatisez vos tâches sans coder, jusqu'à la mise en production."
 ---

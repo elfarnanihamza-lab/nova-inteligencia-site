@@ -73,7 +73,7 @@ export default defineConfig({
       ? []
       : [
           sitemap({
-            filter: (page) => !/\/(mentions-legales|politique-de-confidentialite|offre|tag)(\/|$)/.test(page),
+            filter: (page) => !/\/(mentions-legales|politique-de-confidentialite|offre|tag|categorie)(\/|$)/.test(page),
           }),
         ]),
     mdx(),

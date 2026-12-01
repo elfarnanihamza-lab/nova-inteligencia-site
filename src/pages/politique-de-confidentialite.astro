@@ -8,7 +8,7 @@ import { ph, visible } from '~/utils/placeholders';
 const metadata = {
   title: 'Politique de confidentialité',
   description:
-    'Politique de confidentialité de Nova Inteligencia Group : données collectées, finalités, durée de conservation et droits.',
+    'Politique de confidentialité de Nova Inteligencia Group : données collectées, WhatsApp, mesure publicitaire, hébergement et vos droits.',
   robots: { index: false, follow: true },
 };
 const c = SITE_CONFIG.contact;
@@ -35,8 +35,15 @@ const c = SITE_CONFIG.contact;
       </p>
       <h2>Données collectées</h2>
       <p>
-        Via les formulaires du site : nom, prénom, adresse e-mail, téléphone, entreprise, formation concernée et
-        message.
+        Via les formulaires du site, selon le formulaire : nom, téléphone, adresse e-mail, ville, profil (particulier,
+        entreprise ou étudiant), formation ou service concerné et message.
+      </p>
+      <h2>Envoi de votre demande par WhatsApp</h2>
+      <p>
+        Lorsque vous validez un formulaire, le site ouvre WhatsApp avec un message déjà rédigé qui reprend vos réponses.
+        La demande ne nous parvient que si vous appuyez sur « Envoyer ». WhatsApp, service du groupe Meta, traite alors
+        ces informations selon sa propre politique de confidentialité, et elles peuvent être traitées hors du Maroc. Le
+        site n'enregistre pas vos réponses sur un serveur. Vous pouvez aussi nous écrire par e-mail.
       </p>
       <h2>Finalités</h2>
       <p>Répondre à vos demandes d'information, traiter vos inscriptions et établir des devis pour les entreprises.</p>
@@ -53,18 +60,21 @@ const c = SITE_CONFIG.contact;
         Vous disposez d'un droit d'accès, de rectification et d'opposition sur vos données. Pour l'exercer, écrivez à
         <a href={`mailto:${c.email}`}>{c.email}</a>.
       </p>
-      {
-        visible('[À COMPLÉTER]') && (
-          <>
-            <h2>Cookies et mesure d'audience</h2>
-            <p
-              set:html={ph(
-                "Outils de mesure d'audience et cookies utilisés : [À COMPLÉTER] (le site n'en utilise aucun par défaut)."
-              )}
-            />
-          </>
-        )
-      }
+      <h2>Mesure publicitaire (Pixel Meta)</h2>
+      <p>
+        La page destinée à nos publicités (<a href="/offre">/offre</a>) utilise le Pixel Meta. Il sert à mesurer
+        l'efficacité de nos annonces sur Facebook et Instagram. Notre code lui signale la visite de la page et l'envoi
+        d'une demande. Meta reçoit aussi des données techniques, comme l'adresse IP et le navigateur, et peut déposer
+        des cookies. Vous pouvez les bloquer dans les réglages de votre navigateur et gérer vos préférences
+        publicitaires dans votre compte Meta.
+      </p>
+      <h2>Hébergement et services tiers</h2>
+      <p>
+        Le site est hébergé par GitHub Pages et diffusé par Cloudflare. Ces prestataires traitent des données
+        techniques, dont l'adresse IP, pour afficher et protéger le site. La carte de la section « Au cœur de Casablanca
+        » est fournie par Google Maps lorsqu'elle s'affiche. Le site mémorise aussi dans votre navigateur la fermeture
+        du bandeau d'annonce.
+      </p>
     </div>
   </Section>
 </Layout>
