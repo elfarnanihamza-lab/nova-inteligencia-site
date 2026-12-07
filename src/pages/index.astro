@@ -225,9 +225,18 @@ const faq = [
               Toutes les formations par métier <Icon name="tabler:arrow-right" class="h-5 w-5" aria-hidden="true" />
             </a>
           </div>
-          <ul class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" role="list">
+          <ul
+            class="metier-track mt-12 flex [scrollbar-width:none] [&::-webkit-scrollbar]:hidden snap-x snap-mandatory gap-6 overflow-x-auto pb-4"
+            role="list"
+            data-auto-carousel
+            aria-label="Formations IA par métier : défilement automatique, survolez ou touchez pour arrêter"
+          >
             {metiers.map((f, i) => (
-              <CatalogueCard formation={f} index={i} />
+              <CatalogueCard
+                formation={f}
+                index={i}
+                class="w-[82%] shrink-0 snap-start sm:w-[calc(50%-12px)] lg:w-[calc((100%-48px)/3)]"
+              />
             ))}
           </ul>
         </div>
@@ -582,3 +591,26 @@ const faq = [
     }
   </style>
 </Layout>
+
+<script>
+  const track = document.querySelector<HTMLElement>('[data-auto-carousel]');
+  if (track && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let paused = false;
+    const step = () => {
+      const cards = track.children;
+      if (cards.length < 2) return;
+      const w = (cards[1] as HTMLElement).offsetLeft - (cards[0] as HTMLElement).offsetLeft;
+      const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      track.scrollTo({ left: atEnd ? 0 : track.scrollLeft + w, behavior: 'smooth' });
+    };
+    const stop = () => (paused = true);
+    const go = () => (paused = false);
+    ['pointerenter', 'focusin', 'touchstart'].forEach((e) => track.addEventListener(e, stop, { passive: true }));
+    ['pointerleave', 'focusout', 'touchend'].forEach((e) => track.addEventListener(e, go, { passive: true }));
+    let visible = false;
+    new IntersectionObserver(([en]) => (visible = en.isIntersecting)).observe(track);
+    setInterval(() => {
+      if (!paused && visible && !document.hidden) step();
+    }, 3500);
+  }
+</script>
