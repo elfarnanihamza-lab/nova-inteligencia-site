@@ -19,4 +19,5 @@ Photos issues de [Pexels](https://www.pexels.com) (licence Pexels : usage gratui
 | metier-doctorants            | Pexels n° 3932570                  |
 | metier-finance               | Pexels n° 8353811                  |
 | metier-architectes           | Pexels n° 6285158                  |
+| metier-medecins              | Pexels n° 39192410                 |
 | casablanca-mosquee-hassan-ii | Unsplash (photo d'origine du site) |
