@@ -23,6 +23,7 @@ const metadata = {
 const all = (await getCollection('formations', ({ data }) => !data.draft)).sort((a, b) => a.data.order - b.data.order);
 const spotlight = all.filter((f) => f.data.featured).slice(0, 6);
 const categoryCount = new Set(all.map((f) => f.data.categorie)).size;
+const metiers = all.filter((f) => f.data.categorie === 'ia-metier');
 const freeCount = all.filter((f) => priceKind(f.data.prix, f.data.devise) === 'free').length;
 const catLabel = (k: string) => CATEGORIES[k]?.label ?? k;
 const level = (f: (typeof all)[number]) =>
@@ -78,7 +79,7 @@ const faq = [
   {
     question: 'Quelles formations en intelligence artificielle proposez-vous ?',
     answer:
-      "Des formations en intelligence artificielle (Claude et ChatGPT, agents IA et automatisation), en marketing digital et en vibe coding, des programmes d'entrepreneuriat et d'innovation, et une IA Junior Academy.",
+      "Des formations en intelligence artificielle (Claude et ChatGPT, agents IA et automatisation), en marketing digital et en vibe coding, des formations d'IA par métier (droit, finance, recherche, architecture), des programmes d'entrepreneuriat et d'innovation, et une IA Junior Academy.",
   },
   {
     question: 'Où se trouve Nova Inteligencia Group ?',
@@ -198,6 +199,41 @@ const faq = [
       </ul>
     </div>
   </section>
+
+  <!-- 1 ter. L'IA POUR VOTRE MÉTIER : affiches typographiques, une carte par profession -->
+  {
+    metiers.length > 0 && (
+      <section class="cv-auto border-t border-[#111111] bg-white py-16 md:py-24" aria-labelledby="metier-title">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6">
+          <div class="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p class="inline-block bg-[#e4f84a] px-2 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#111111]">
+                IA par métier
+              </p>
+              <h2
+                id="metier-title"
+                class="mt-4 font-heading text-4xl font-bold leading-[1.02] tracking-[-0.03em] text-[#111111] text-balance md:text-6xl"
+              >
+                L'IA pour votre métier
+              </h2>
+              <p class="mt-4 max-w-2xl text-lg leading-relaxed text-[#555555]">
+                Une formation pensée pour votre profession : des usages concrets, des assistants adaptés à vos tâches et
+                des réflexes de fiabilité.
+              </p>
+            </div>
+            <a href={categoryHref('ia-metier')} class="btn">
+              Toutes les formations par métier <Icon name="tabler:arrow-right" class="h-5 w-5" aria-hidden="true" />
+            </a>
+          </div>
+          <ul class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" role="list">
+            {metiers.map((f, i) => (
+              <CatalogueCard formation={f} index={i} />
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
 
   <!-- 2. PROGRAMMES : index éditorial -->
   <section

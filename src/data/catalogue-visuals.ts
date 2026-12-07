@@ -11,13 +11,14 @@
  */
 import { ACCENTS, type SessionAccent } from '~/data/sessions';
 
-export type CategoryKey = 'ia' | 'marketing-digital' | 'vibe-coding' | 'innovation' | 'junior';
+export type CategoryKey = 'ia' | 'marketing-digital' | 'vibe-coding' | 'ia-metier' | 'innovation' | 'junior';
 
 /** Couleur des boutons de filtre (par catégorie). */
 export const CATEGORY_ACCENT: Record<CategoryKey, SessionAccent> = {
   ia: 'bleu',
   'marketing-digital': 'bleu',
   'vibe-coding': 'bleu',
+  'ia-metier': 'bleu',
   innovation: 'orange',
   junior: 'vert',
 };

@@ -9,6 +9,7 @@ import Section from '~/components/nova/Section.astro';
 import FormationCard from '~/components/nova/FormationCard.astro';
 import ContactForm from '~/components/nova/ContactForm.astro';
 import Photo from '~/components/nova/Photo.astro';
+import AffichePoster from '~/components/nova/AffichePoster.astro';
 import StructuredData from '~/components/common/StructuredData.astro';
 import { CATEGORIES, SITE_CONFIG, SHOW_PLACEHOLDERS, whatsappLink } from '~/site.config';
 import { ph, formatPrice, priceKind, hasPh, visible } from '~/utils/placeholders';
@@ -229,7 +230,14 @@ const signup = `/contact?formation=${entry.id}#formulaire`;
       <aside class="lg:sticky lg:top-24 lg:self-start">
         <div class="overflow-hidden rounded-2xl border border-line bg-white shadow-sm">
           {
-            photo && (
+            d.affiche && (
+              <div class="aspect-[16/10] border-b border-line">
+                <AffichePoster sujet={d.affiche} icone={d.icone} photo={d.affichePhoto} />
+              </div>
+            )
+          }
+          {
+            !d.affiche && photo && (
               <Photo
                 name={photo.name}
                 alt={photo.alt}

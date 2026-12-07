@@ -14,4 +14,9 @@ Photos issues de [Pexels](https://www.pexels.com) (licence Pexels : usage gratui
 | formation-reunion-ecran      | Pexels n° 39204824                 |
 | formation-equipe-portables   | Pexels n° 34221175                 |
 | formation-bureau-colore      | Pexels n° 39219411                 |
+| metier-professionnels        | Pexels n° 6893926                  |
+| metier-juristes              | Pexels n° 4427630                  |
+| metier-doctorants            | Pexels n° 3932570                  |
+| metier-finance               | Pexels n° 8353811                  |
+| metier-architectes           | Pexels n° 6285158                  |
 | casablanca-mosquee-hassan-ii | Unsplash (photo d'origine du site) |

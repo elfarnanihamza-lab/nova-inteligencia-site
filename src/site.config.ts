@@ -231,6 +231,12 @@ export const CATEGORIES: Record<string, { label: string; description: string; ic
     label: 'Vibe coding',
     description: "Créer un site ou une application en décrivant son besoin à l'IA.",
   },
+  'ia-metier': {
+    icon: 'tabler:briefcase',
+    label: 'IA par métier',
+    description:
+      "L'IA générative appliquée à votre métier : droit, finance, recherche, architecture et autres professions.",
+  },
   innovation: {
     icon: 'tabler:bulb',
     label: 'Entrepreneuriat & innovation',

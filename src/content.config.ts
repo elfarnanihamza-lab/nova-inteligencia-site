@@ -78,8 +78,8 @@ const formationCollection = defineCollection({
   loader: glob({ pattern: ['*.md', '*.mdx'], base: 'src/data/formations' }),
   schema: z.object({
     title: z.string(),
-    /** ia | marketing-digital | vibe-coding | innovation | junior (voir CATEGORIES dans src/site.config.ts) */
-    categorie: z.enum(['ia', 'marketing-digital', 'vibe-coding', 'innovation', 'junior']),
+    /** ia | marketing-digital | vibe-coding | ia-metier | innovation | junior (voir CATEGORIES dans src/site.config.ts) */
+    categorie: z.enum(['ia', 'marketing-digital', 'vibe-coding', 'ia-metier', 'innovation', 'junior']),
     /** Libellé du niveau affiché (ex. « Niveau 1 — Débutant »). */
     niveau: z.string().default(TBD),
     /** 1, 2 ou 3 : sert au filtre du catalogue. Laisser vide si non applicable. */
@@ -90,6 +90,12 @@ const formationCollection = defineCollection({
     prixNote: z.string().optional(),
 
     resume: z.string(),
+    /** Affiche typographique « IA POUR … » : métier en majuscules (ex. « LES JURISTES »). Remplace la photo. */
+    affiche: z.string().optional(),
+    /** Icône Tabler de l'affiche (ex. « tabler:scale »). */
+    icone: z.string().optional(),
+    /** Photo de fond de l'affiche (nom dans src/assets/images/photos, sans .jpg). */
+    affichePhoto: z.string().optional(),
     /** Texte long de la section « Description » de la fiche. Vide = section masquée. */
     description_detaillee: z.string().default(''),
     /** Outils affichés en pastilles (« Outils que vous allez apprendre »). Liste vide = section masquée. */

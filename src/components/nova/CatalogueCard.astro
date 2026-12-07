@@ -7,6 +7,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { Icon } from 'astro-icon/components';
 import Photo from '~/components/nova/Photo.astro';
+import AffichePoster from '~/components/nova/AffichePoster.astro';
 import { CATEGORIES } from '~/site.config';
 import { PHOTOS } from '~/data/catalogue-visuals';
 import { ph, formatPrice, priceKind, visible, hasPh } from '~/utils/placeholders';
@@ -30,6 +31,7 @@ const modalites = hasPh(d.modalites) ? undefined : d.modalites;
 const photo = PHOTOS[formation.id] ?? { name: 'equipe-marketing', position: 'center' };
 const COLOR: Record<string, string> = {
   ia: '#111111',
+  'ia-metier': '#111111',
   innovation: '#111111',
   junior: '#059669',
 };
@@ -46,17 +48,23 @@ const color = COLOR[d.categorie] ?? '#111111';
 >
   <article class="cat-inner">
     <div class="cat-media">
-      <Photo
-        name={photo.name}
-        alt=""
-        aspect="16/10"
-        tint={false}
-        widths={[400, 640, 800]}
-        sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 92vw"
-        position={photo.position}
-        class="h-full w-full !rounded-none"
-        loading={index < 3 ? 'eager' : 'lazy'}
-      />
+      {
+        d.affiche ? (
+          <AffichePoster sujet={d.affiche} icone={d.icone} photo={d.affichePhoto} />
+        ) : (
+          <Photo
+            name={photo.name}
+            alt=""
+            aspect="16/10"
+            tint={false}
+            widths={[400, 640, 800]}
+            sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 92vw"
+            position={photo.position}
+            class="h-full w-full !rounded-none"
+            loading={index < 3 ? 'eager' : 'lazy'}
+          />
+        )
+      }
       <span class="cat-badge">
         <Icon name={cat.icon} aria-hidden="true" />
         {cat.label}

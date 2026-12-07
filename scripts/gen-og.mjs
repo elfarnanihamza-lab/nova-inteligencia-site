@@ -19,6 +19,7 @@ const CAT = {
   ia: 'Intelligence artificielle',
   'marketing-digital': 'Marketing digital',
   'vibe-coding': 'Vibe coding',
+  'ia-metier': 'IA par métier',
   innovation: 'Entrepreneuriat & innovation',
   junior: 'Junior',
 };
