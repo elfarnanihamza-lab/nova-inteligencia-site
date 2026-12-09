@@ -92,7 +92,7 @@ export const SITE_CONFIG = {
     /** Format affiché, ex. « +212 6 00 00 00 00 ». TBD tant que non fourni. */
     phone: TBD,
     /** Numéro WhatsApp des boutons du site (même numéro que les formulaires), format international sans « + » ni espaces. PUBLIC_WHATSAPP_NUMBER le remplace si besoin. */
-    whatsapp: (import.meta.env.PUBLIC_WHATSAPP_NUMBER as string | undefined) || '212667944611',
+    whatsapp: (import.meta.env.PUBLIC_WHATSAPP_NUMBER as string | undefined) || '212730805882',
     whatsappMessage: 'Bonjour, je souhaite avoir des informations sur vos formations.',
     hours: TBD,
     address: {
@@ -128,7 +128,7 @@ export const SITE_CONFIG = {
    */
   form: {
     /** Numéro WhatsApp Business qui reçoit les demandes des formulaires (format international sans « + »). */
-    whatsapp: ((import.meta.env.PUBLIC_FORM_WHATSAPP as string | undefined) || '212667944611').replace(/\D/g, ''),
+    whatsapp: ((import.meta.env.PUBLIC_FORM_WHATSAPP as string | undefined) || '212730805882').replace(/\D/g, ''),
     /** Renseigné par la variable d'environnement PUBLIC_FORM_WEBHOOK (fichier .env ou réglages de l'hébergeur). */
     endpoint: (import.meta.env.PUBLIC_FORM_WEBHOOK as string | undefined) || '',
     /** Démo sans webhook : l'envoi est désactivé et un message l'explique (aucune demande n'est transmise). */

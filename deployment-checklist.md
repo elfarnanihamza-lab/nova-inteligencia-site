@@ -17,7 +17,7 @@ BASE="https://votre-demo.vercel.app"
 ## 0. Prérequis
 
 - [ ] Le build Vercel est « Ready » (aucune erreur dans les logs de build).
-- [ ] Les variables d'environnement de la démo sont bien celles attendues (Settings → Environment Variables) : `PUBLIC_DEMO_MODE=true`, `PUBLIC_SHOW_PLACEHOLDERS=false`, `PUBLIC_WHATSAPP_NUMBER=212667944611`, `PUBLIC_FORM_WEBHOOK` vide.
+- [ ] Les variables d'environnement de la démo sont bien celles attendues (Settings → Environment Variables) : `PUBLIC_DEMO_MODE=true`, `PUBLIC_SHOW_PLACEHOLDERS=false`, `PUBLIC_WHATSAPP_NUMBER=212730805882`, `PUBLIC_FORM_WEBHOOK` vide.
 - [ ] Le build a été relancé **après** la dernière modification d'une variable `PUBLIC_*` (elles sont figées au build).
 - [ ] Le domaine `novaconsort.com` n'est pas rattaché au projet et aucun DNS n'a été modifié.
 
@@ -97,7 +97,7 @@ curl -s -o /dev/null -w "%{http_code}\n" "$BASE/sitemap-0.xml"       # attendu :
 ## 5. WhatsApp
 
 - [ ] Le bouton flottant est visible (ordinateur et mobile), fond bleu nuit, libellé au survol sur ordinateur.
-- [ ] Le lien est `https://wa.me/212667944611?text=…` (message pré-rempli) et s'ouvre dans un nouvel onglet :
+- [ ] Le lien est `https://wa.me/212730805882?text=…` (message pré-rempli) et s'ouvre dans un nouvel onglet :
       `curl -s "$BASE/" | grep -oE 'https://wa\.me/[0-9]+[^"]*' | sort -u`
 - [ ] Un seul numéro apparaît dans tout le site (aucun numéro dupliqué ou factice) :
       `for p in / /contact /entreprises /a-propos; do curl -s "$BASE$p" | grep -oE 'wa\.me/[0-9]+' ; done | sort | uniq -c`

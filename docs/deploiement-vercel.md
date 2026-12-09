@@ -85,7 +85,7 @@ Vercel considère `main` comme branche de production. `main` ne contient pas enc
 | -------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `PUBLIC_DEMO_MODE`         | `true`         | `noindex, nofollow`, pas de sitemap, formulaires désactivés sans webhook (aucun témoignage d'exemple : ils sont réservés au développement local) |
 | `PUBLIC_SHOW_PLACEHOLDERS` | `false`        | masque tous les « [À COMPLÉTER] »                                                                                                                |
-| `PUBLIC_WHATSAPP_NUMBER`   | `212667944611` | affiché dans le lien `wa.me` (public par nature)                                                                                                 |
+| `PUBLIC_WHATSAPP_NUMBER`   | `212730805882` | affiché dans le lien `wa.me` (public par nature)                                                                                                 |
 | `PUBLIC_FORM_WEBHOOK`      | _(vide)_       | tant qu'aucun traitement n'est configuré, l'envoi reste désactivé                                                                                |
 | `SITE_URL`                 | _(facultatif)_ | URL exacte de la démo ; sinon, en démo, `VERCEL_PROJECT_PRODUCTION_URL` est utilisée automatiquement                                             |
 
@@ -95,7 +95,7 @@ En ligne de commande :
 ```bash
 npx vercel env add PUBLIC_DEMO_MODE production            # saisir : true
 npx vercel env add PUBLIC_SHOW_PLACEHOLDERS production    # saisir : false
-npx vercel env add PUBLIC_WHATSAPP_NUMBER production      # saisir : 212667944611
+npx vercel env add PUBLIC_WHATSAPP_NUMBER production      # saisir : 212730805882
 # PUBLIC_FORM_WEBHOOK : ne pas la créer (vide)
 ```
 
