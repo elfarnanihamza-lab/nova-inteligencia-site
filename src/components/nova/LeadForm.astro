@@ -1,7 +1,7 @@
 ---
 /**
  * Formulaire court de la landing page publicitaire (/offre) : 4 champs pour convertir un maximum de prospects.
- *   Nom* · Téléphone* (+212) · Ville (champ libre, laissé vide) · Programme (tous les programmes proposés sur la page) · Consentement*
+ *   Nom* · Téléphone* (+212) · Programme (moins de champs = plus d'inscriptions). Pas de case à cocher : mention de consentement sous le bouton.
  * La demande s'ouvre dans WhatsApp Business, message déjà rédigé (le prospect n'a qu'à appuyer sur « Envoyer »).
  * Spécifique à /offre : le formulaire commun du site (ContactForm) n'est pas touché.
  * Mesure : émet l'événement « nova:lead » (consommé par le Pixel Meta de la page, s'il est installé).
@@ -94,18 +94,6 @@ const label = 'mb-1 block text-sm font-semibold text-[#111111]';
 
     <div class="grid gap-4">
       <div>
-        <label for={id('ville')} class={label}>Ville</label>
-        <input
-          id={id('ville')}
-          name="ville"
-          type="text"
-          maxlength="80"
-          autocomplete="address-level2"
-          class={field}
-          placeholder="Votre ville"
-        />
-      </div>
-      <div>
         <label for={id('formation')} class={label}>Programme</label>
         <select id={id('formation')} name="formation" class:list={[field, 'lead-select']}>
           <option value="">Je ne sais pas encore, conseillez-moi</option>
@@ -134,37 +122,18 @@ const label = 'mb-1 block text-sm font-semibold text-[#111111]';
       <input id={id('website')} name="website" type="text" tabindex="-1" autocomplete="off" />
     </div>
 
-    <div>
-      <label class="flex min-h-11 cursor-pointer items-start gap-3 text-sm leading-6 text-[#4a4a46]">
-        <input
-          id={id('consent')}
-          type="checkbox"
-          name="consent"
-          required
-          class="mt-1 h-5 w-5 shrink-0 accent-[#111111]"
-          aria-describedby={id('consent-err')}
-          data-label="Consentement"
-        />
-        <span>
-          J'accepte que Nova traite mes données pour répondre à ma demande (loi n° 09-08).
-          <a
-            href="/politique-de-confidentialite"
-            class="flex min-h-11 w-fit items-center font-semibold text-[#111111] underline underline-offset-2"
-          >
-            Confidentialité
-          </a>
-        </span>
-      </label>
-      <p id={id('consent-err')} class="field-error mt-1 text-sm text-[#b42318]" aria-live="polite"></p>
-    </div>
-
-    <button type="submit" class="btn-primary w-full" data-submit>
-      <Icon name="tabler:brand-whatsapp" class="h-5 w-5" aria-hidden="true" />
+    <button type="submit" class="cta-wa w-full" data-submit>
+      <Icon name="tabler:brand-whatsapp" class="h-6 w-6" aria-hidden="true" />
       <span>{buttonLabel}</span>
+      <Icon name="tabler:arrow-right" class="arrow h-5 w-5" aria-hidden="true" />
     </button>
     <p class="flex items-center justify-center gap-2 text-center text-sm text-[#4a4a46]">
       <Icon name="tabler:lock" class="h-4 w-4 shrink-0" aria-hidden="true" />
       Sans engagement. Nous vous répondons sur WhatsApp.
+    </p>
+    <p class="text-center text-xs leading-5 text-[#6b6b66]">
+      En envoyant, vous acceptez le traitement de vos données pour répondre à votre demande (loi n° 09-08).
+      <a href="/politique-de-confidentialite" class="underline underline-offset-2">Confidentialité</a>
     </p>
   </form>
 
@@ -247,7 +216,6 @@ const label = 'mb-1 block text-sm font-semibold text-[#111111]';
         : normalizePhone(el.value)
           ? ''
           : 'Numéro invalide : 9 chiffres commençant par 5, 6 ou 7 (ex. 6 12 34 56 78).',
-    consent: (el) => ((el as HTMLInputElement).checked ? '' : 'Cochez la case pour envoyer votre demande.'),
   };
 
   document.querySelectorAll<HTMLFormElement>('form.lead-form').forEach((form) => {
