@@ -17,7 +17,7 @@ import Layout from '~/layouts/Layout.astro';
 import Logo from '~/components/Logo.astro';
 import Faq from '~/components/nova/Faq.astro';
 import LeadForm from '~/components/nova/LeadForm.astro';
-import { SITE_CONFIG } from '~/site.config';
+import { SITE_CONFIG, CATEGORIES } from '~/site.config';
 
 const metadata = {
   title: 'Formations en intelligence artificielle | Nova',
@@ -39,6 +39,16 @@ const EXCLUDED = ['innovation'];
 const all = (await getCollection('formations', ({ data }) => !data.draft && !EXCLUDED.includes(data.categorie))).sort(
   (a, b) => a.data.order - b.data.order
 );
+const groups = Object.entries(CATEGORIES)
+  .filter(([key]) => !EXCLUDED.includes(key))
+  .map(([key, c]) => ({ key, ...c, items: all.filter((f) => f.data.categorie === key) }))
+  .filter((g) => g.items.length);
+
+// Chaque programme ouvre directement WhatsApp, avec un message déjà rédigé pour ce programme.
+const waFor = (titre: string) =>
+  `https://wa.me/${LANDING_WHATSAPP}?text=${encodeURIComponent(`Bonjour, je souhaite des informations sur : ${titre}.`)}`;
+const entreprises = ['Formation sur mesure pour mon entreprise', 'Service marketing digital pour mon entreprise'];
+
 // Bandeau défilant : titres des programmes proposés.
 const ticker = [...all.map((f) => f.data.title), 'Formation sur mesure pour entreprises', 'Marketing digital'];
 
@@ -193,6 +203,74 @@ const faq = [
             </ul>
           ))
         }
+      </div>
+    </section>
+
+    <!-- Programmes : chaque ligne ouvre WhatsApp avec le programme déjà indiqué dans le message -->
+    <section class="rv bg-white py-12 md:py-20" aria-labelledby="prog-title">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <h2 id="prog-title" class="max-w-[680px] text-3xl font-semibold tracking-tight text-balance md:text-5xl">
+          Nos programmes
+        </h2>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {
+            groups.map((g, i) => (
+              <div class="card rv-item rounded-xl border border-[#111111] bg-white p-5 md:p-6" style={`--i:${i}`}>
+                <div class="flex items-center gap-3">
+                  <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#e4f84a]">
+                    <Icon name={g.icon} class="h-6 w-6" aria-hidden="true" />
+                  </span>
+                  <h3 class="text-xl font-semibold">{g.label}</h3>
+                </div>
+                <ul class="mt-4" role="list">
+                  {g.items.map((f) => (
+                    <li>
+                      <a
+                        href={waFor(f.data.title)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-wa-program
+                        class="pick flex min-h-11 items-center justify-between gap-3 border-t border-[#e5e5df] py-2 text-sm font-medium"
+                      >
+                        <span>{f.data.title}</span>
+                        <Icon name="tabler:brand-whatsapp" class="h-5 w-5 shrink-0 text-[#128c4a]" aria-hidden="true" />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))
+          }
+          <div
+            class="card rv-item rounded-xl border border-[#111111] bg-[#111111] p-5 text-white md:p-6"
+            style={`--i:${groups.length}`}
+          >
+            <div class="flex items-center gap-3">
+              <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#e4f84a] text-[#111111]">
+                <Icon name="tabler:building" class="h-6 w-6" aria-hidden="true" />
+              </span>
+              <h3 class="text-xl font-semibold">Entreprises</h3>
+            </div>
+            <ul class="mt-4" role="list">
+              {
+                entreprises.map((t) => (
+                  <li>
+                    <a
+                      href={waFor(t)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-wa-program
+                      class="pick pick-dark flex min-h-11 items-center justify-between gap-3 border-t border-white/20 py-2 text-sm font-medium"
+                    >
+                      <span>{t}</span>
+                      <Icon name="tabler:brand-whatsapp" class="h-5 w-5 shrink-0 text-[#e4f84a]" aria-hidden="true" />
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -451,6 +529,18 @@ const faq = [
     }
   }
 
+  .pick {
+    transition: background-color 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .pick:hover {
+      background: #f7fcc4;
+    }
+    .pick-dark:hover {
+      background: rgb(255 255 255 / 10%);
+    }
+  }
+
   /* Cartes : légère montée au survol, flèche qui avance */
   .card {
     transition:
@@ -526,6 +616,11 @@ const faq = [
 </script>
 
 <script>
+  // Un programme ouvert sur WhatsApp compte comme une demande (Pixel Meta).
+  document.querySelectorAll('[data-wa-program]').forEach((a) => {
+    a.addEventListener('click', () => document.dispatchEvent(new CustomEvent('nova:lead')));
+  });
+
   // Barre d'action fixe (téléphone) : masquée tant qu'un formulaire est visible.
   const bar = document.getElementById('sticky-cta');
   if (bar && 'IntersectionObserver' in window) {
