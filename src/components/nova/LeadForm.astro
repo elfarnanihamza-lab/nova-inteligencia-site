@@ -1,7 +1,7 @@
 ---
 /**
  * Formulaire court de la landing page publicitaire (/offre) : 4 champs pour convertir un maximum de prospects.
- *   Nom* · Téléphone* (+212) · Programme (moins de champs = plus d'inscriptions). Pas de case à cocher : mention de consentement sous le bouton.
+ *   Nom* · Téléphone* (+212) · Ville (champ libre, laissé vide, facultatif) · Programme. Pas de case à cocher : mention de consentement sous le bouton.
  * La demande s'ouvre dans WhatsApp Business, message déjà rédigé (le prospect n'a qu'à appuyer sur « Envoyer »).
  * Spécifique à /offre : le formulaire commun du site (ContactForm) n'est pas touché.
  * Mesure : émet l'événement « nova:lead » (consommé par le Pixel Meta de la page, s'il est installé).
@@ -93,6 +93,18 @@ const label = 'mb-1 block text-sm font-semibold text-[#111111]';
     </div>
 
     <div class="grid gap-4">
+      <div>
+        <label for={id('ville')} class={label}>Ville</label>
+        <input
+          id={id('ville')}
+          name="ville"
+          type="text"
+          maxlength="80"
+          autocomplete="address-level2"
+          class={field}
+          placeholder="Votre ville"
+        />
+      </div>
       <div>
         <label for={id('formation')} class={label}>Programme</label>
         <select id={id('formation')} name="formation" class:list={[field, 'lead-select']}>
