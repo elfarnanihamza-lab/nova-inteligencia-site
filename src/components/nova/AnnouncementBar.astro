@@ -10,14 +10,29 @@
 import { Icon } from 'astro-icon/components';
 import { ANNOUNCEMENT } from '~/site.config';
 
-const { enabled, id, items } = ANNOUNCEMENT;
+export interface Props {
+  /** Messages propres à une page (par défaut : ceux de ANNOUNCEMENT dans site.config.ts). */
+  items?: Array<{ text: string; cta: string; href: string }>;
+  /** Identifiant de la barre (sert à mémoriser sa fermeture). */
+  id?: string;
+  /** 'dark' : fond noir et texte citron (landing) ; sinon fond citron. */
+  tone?: 'light' | 'dark';
+}
+const props = Astro.props;
+const enabled = props.items ? true : ANNOUNCEMENT.enabled;
+const id = props.id ?? ANNOUNCEMENT.id;
+const items = props.items ?? ANNOUNCEMENT.items;
+const dark = props.tone === 'dark';
 const copies = [0, 1];
 ---
 
 {
   enabled && items.length > 0 && (
     <div
-      class="announce border-b border-[#111111] bg-[#e4f84a] text-[#111111]"
+      class:list={[
+        'announce border-b border-[#111111]',
+        dark ? 'bg-[#111111] text-[#e4f84a]' : 'bg-[#e4f84a] text-[#111111]',
+      ]}
       data-announce
       role="region"
       aria-label="Annonces"
@@ -45,7 +60,10 @@ const copies = [0, 1];
         </div>
         <button
           type="button"
-          class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md hover:bg-black/10"
+          class:list={[
+            'inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md',
+            dark ? 'hover:bg-white/15' : 'hover:bg-black/10',
+          ]}
           aria-label="Fermer les annonces"
           data-announce-close
           hidden
@@ -90,7 +108,7 @@ const copies = [0, 1];
     text-underline-offset: 4px;
   }
   .announce-link:focus-visible {
-    outline: 3px solid #111111;
+    outline: 3px solid currentColor;
     outline-offset: 2px;
   }
   .announce-sep {

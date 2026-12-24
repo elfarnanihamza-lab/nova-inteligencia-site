@@ -15,6 +15,7 @@ import { getCollection } from 'astro:content';
 import { Icon } from 'astro-icon/components';
 import Layout from '~/layouts/Layout.astro';
 import Logo from '~/components/Logo.astro';
+import AnnouncementBar from '~/components/nova/AnnouncementBar.astro';
 import Faq from '~/components/nova/Faq.astro';
 import LeadForm from '~/components/nova/LeadForm.astro';
 import { SITE_CONFIG, CATEGORIES } from '~/site.config';
@@ -50,6 +51,25 @@ const waFor = (titre: string) =>
 const entreprises = ['Formation sur mesure pour mon entreprise', 'Service marketing digital pour mon entreprise'];
 
 // Bandeau défilant : titres des programmes proposés.
+// Barre d'annonce de la landing (messages exacts, sans offre ni date inventées).
+const annonces = [
+  {
+    text: 'Recevez le programme de votre formation sur WhatsApp, gratuitement.',
+    cta: 'Je le reçois',
+    href: '#inscription',
+  },
+  {
+    text: 'IA, marketing digital, vibe coding : pour les pros, les étudiants et les enfants dès 5 ans.',
+    cta: 'Voir les programmes',
+    href: '#programmes',
+  },
+  {
+    text: 'Une question ? Notre équipe vous répond sur WhatsApp.',
+    cta: 'Écrire',
+    href: `https://wa.me/${LANDING_WHATSAPP}?text=${encodeURIComponent("Bonjour, j'ai une question sur vos formations.")}`,
+  },
+];
+
 const ticker = [...all.map((f) => f.data.title), 'Formation sur mesure pour entreprises', 'Marketing digital'];
 
 const benefits = [
@@ -115,6 +135,8 @@ const faq = [
       )
     }
   </Fragment>
+
+  <AnnouncementBar items={annonces} id="offre-2026" tone="dark" />
 
   <!-- En-tête réduit : logo au centre sur téléphone, à gauche dès la tablette ; bouton d'action à droite -->
   <header class="sticky top-0 z-40 border-b border-[#111111] bg-white/95 backdrop-blur">
@@ -207,7 +229,7 @@ const faq = [
     </section>
 
     <!-- Programmes : chaque ligne ouvre WhatsApp avec le programme déjà indiqué dans le message -->
-    <section class="rv bg-white py-12 md:py-20" aria-labelledby="prog-title">
+    <section id="programmes" class="rv scroll-mt-20 bg-white py-12 md:py-20" aria-labelledby="prog-title">
       <div class="mx-auto max-w-7xl px-4 sm:px-6">
         <h2 id="prog-title" class="max-w-[680px] text-3xl font-semibold tracking-tight text-balance md:text-5xl">
           Nos programmes
