@@ -19,7 +19,7 @@ export const headerData = {
     { text: 'Entreprises', href: getPermalink('/entreprises') },
     { text: 'Le journal', href: getBlogPermalink() },
   ],
-  actions: [{ variant: 'primary' as const, text: 'Nous rencontrer', href: getPermalink('/contact') }],
+  actions: [{ variant: 'primary' as const, text: 'Nous contacter', href: getPermalink('/contact') }],
 };
 
 const social = SITE_CONFIG.social;

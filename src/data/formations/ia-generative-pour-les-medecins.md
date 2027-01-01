@@ -47,8 +47,9 @@ programme:
       - 'Confidentialité et données de santé'
       - 'Validation humaine et bonnes pratiques'
 public: 'Médecins généralistes et spécialistes, praticiens libéraux ou hospitaliers et équipes de cabinet, sans prérequis technique'
+modalites: 'À distance, en direct avec un formateur'
 aValider: []
 order: 3.9
-seoTitle: 'Formation IA pour les médecins à Casablanca | Nova'
-seoDescription: 'Formation IA pour médecins à Casablanca : veille, courriers, assistants personnalisés et protection des données de santé.'
+seoTitle: 'Formation IA pour les médecins à distance au Maroc | Nova'
+seoDescription: 'Formation IA pour médecins à distance, en direct avec un formateur : veille, courriers, assistants personnalisés et protection des données de santé.'
 ---

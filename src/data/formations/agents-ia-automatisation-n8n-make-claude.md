@@ -12,8 +12,9 @@ outils:
   - 'WhatsApp Business'
   - 'Notion'
 public: 'Équipes, entrepreneurs, marketeurs'
+modalites: 'À distance, en direct avec un formateur'
 featured: true
 order: 2
-seoTitle: 'Formation agents IA et automatisation à Casablanca | Nova'
-seoDescription: "Formation agents IA et automatisation à Casablanca avec n8n, Make et Claude : automatisez vos tâches sans coder, jusqu'à la mise en production."
+seoTitle: 'Formation agents IA et automatisation à distance | Nova'
+seoDescription: "Formation agents IA et automatisation à distance, en direct : n8n, Make et Claude pour automatiser vos tâches sans coder, jusqu'à la mise en production."
 ---

@@ -41,8 +41,9 @@ programme:
     points:
       - 'Adapté à votre agence'
 public: "Architectes, architectes d'intérieur, urbanistes, paysagistes, BIM managers et chefs de projet"
+modalites: 'À distance, en direct avec un formateur'
 aValider: []
 order: 3.8
-seoTitle: 'Formation IA pour les architectes à Casablanca | Nova'
-seoDescription: 'Formation IA pour architectes, urbanistes et BIM managers à Casablanca : briefs, comptes rendus, présentations et assistants personnalisés.'
+seoTitle: 'Formation IA pour les architectes à distance au Maroc | Nova'
+seoDescription: 'Formation IA à distance, en direct, pour architectes, urbanistes et BIM managers : briefs, comptes rendus, présentations et assistants personnalisés.'
 ---

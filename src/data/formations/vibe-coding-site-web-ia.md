@@ -9,8 +9,9 @@ outils:
   - 'Vercel ou Netlify'
   - 'nom de domaine & hébergement'
 public: 'Entrepreneurs, marketeurs, porteurs de projet'
+modalites: 'À distance, en direct avec un formateur'
 featured: true
 order: 3.2
-seoTitle: 'Formation Vibe Coding : site web | Nova Casablanca'
-seoDescription: "Formation Vibe Coding à Casablanca : créez votre site web avec l'IA (Claude Code), de l'idée à la mise en ligne, sans savoir programmer."
+seoTitle: 'Formation Vibe Coding à distance : créer son site web | Nova'
+seoDescription: "Formation Vibe Coding à distance, en direct : créez votre site web avec l'IA (Claude Code), de l'idée à la mise en ligne, sans savoir programmer."
 ---

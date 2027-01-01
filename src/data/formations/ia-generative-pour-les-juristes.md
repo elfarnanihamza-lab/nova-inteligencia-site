@@ -47,8 +47,9 @@ programme:
       - 'Confidentialité et données sensibles'
       - 'Validation humaine et bonnes pratiques'
 public: "Avocats, juristes d'entreprise, notaires et collaborateurs de cabinet, sans prérequis technique"
+modalites: 'À distance, en direct avec un formateur'
 aValider: []
 order: 3.5
-seoTitle: 'Formation IA pour les juristes à Casablanca | Nova'
-seoDescription: 'Formation IA pour avocats, juristes et notaires à Casablanca : prompts fiables, assistants personnalisés et protection des données.'
+seoTitle: 'Formation IA pour les juristes à distance au Maroc | Nova'
+seoDescription: 'Formation IA à distance, en direct, pour avocats, juristes et notaires : prompts fiables, assistants personnalisés et protection des données.'
 ---

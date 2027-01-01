@@ -141,7 +141,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><
 <rect width="1200" height="630" fill="#071B49"/><rect width="1200" height="630" fill="url(#r)"/>
 <text x="560" y="260" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="50" fill="#ffffff">Formation en</text>
 <text x="560" y="322" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="50" fill="#ffffff">intelligence artificielle</text>
-<text x="560" y="384" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="50" fill="#ffffff">à Casablanca</text>
+<text x="560" y="384" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="50" fill="#ffffff">à distance</text>
 <rect x="560" y="420" width="140" height="5" rx="2.5" fill="url(#g)"/>
 <text x="560" y="480" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#C9D6EE">Apprendre · Innover · Transformer</text></svg>`;
 await opt(sharp(Buffer.from(svg)).composite([{ input: logoLight, left: 90, top: 80 }])).toFile(

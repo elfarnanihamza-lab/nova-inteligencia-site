@@ -5,7 +5,7 @@
  * - Le formulaire est visible dès le premier écran, et répété en bas de page. Pas de menu, pas de lien sortant.
  * - Hors Google : noindex + absente du sitemap (astro.config.ts).
  * - Pixel Meta : variable PUBLIC_META_PIXEL_ID ; sans identifiant, aucun script. Événement « Lead » à l'envoi du formulaire.
- * - Page courte : hero + formulaire, programmes (présélection), 3 raisons, 4 questions, appel final. Bouton vert animé
+ * - Page courte : hero + formulaire, programmes (présélection), 3 raisons, 5 questions, appel final. Bouton vert animé
  *   (halo, reflet, flèche) et barre d'action fixe sur téléphone.
  *   Animations : entrée du hero, surlignage, bandeau défilant, apparitions au défilement.
  *   Tout est limité à transform / opacité et s'arrête avec prefers-reduced-motion.
@@ -21,9 +21,10 @@ import LeadForm from '~/components/nova/LeadForm.astro';
 import { SITE_CONFIG, CATEGORIES } from '~/site.config';
 
 const metadata = {
-  title: 'Formations en intelligence artificielle | Nova',
+  title: 'Formations IA à distance, partout au Maroc | Nova',
   ignoreTitleTemplate: true,
-  description: 'Formations en IA, marketing digital et vibe coding. Recevez le programme sur WhatsApp.',
+  description:
+    'Formations à distance en IA, marketing digital et vibe coding, en direct avec un formateur. Recevez le programme sur WhatsApp.',
   robots: { index: false, follow: false },
 };
 
@@ -53,6 +54,11 @@ const entreprises = ['Formation sur mesure pour mon entreprise', 'Service market
 // Bandeau défilant : titres des programmes proposés.
 // Barre d'annonce de la landing (messages exacts, sans offre ni date inventées).
 const annonces = [
+  {
+    text: 'Formations à distance, en direct avec un formateur, partout au Maroc.',
+    cta: 'Voir les programmes',
+    href: '#programmes',
+  },
   {
     text: 'Recevez le programme de votre formation sur WhatsApp, gratuitement.',
     cta: 'Je le reçois',
@@ -91,6 +97,11 @@ const benefits = [
 ];
 
 const faq = [
+  {
+    question: 'Les formations se suivent-elles à distance ?',
+    answer:
+      'Oui, toutes, depuis n’importe quelle ville du Maroc : vous n’avez pas à vous déplacer. Les séances ont lieu en visioconférence, en direct avec un formateur, à des horaires fixés.',
+  },
   {
     question: 'Quel programme choisir ?',
     answer:
@@ -136,7 +147,7 @@ const faq = [
     }
   </Fragment>
 
-  <AnnouncementBar items={annonces} id="offre-2026" tone="dark" />
+  <AnnouncementBar items={annonces} id="offre-2027" tone="dark" />
 
   <!-- En-tête réduit : logo au centre sur téléphone, à gauche dès la tablette ; bouton d'action à droite -->
   <header class="sticky top-0 z-40 border-b border-[#111111] bg-white/95 backdrop-blur">
@@ -169,7 +180,7 @@ const faq = [
             class="hero-in inline-flex items-center gap-2 bg-[#e4f84a] px-2 py-1 text-xs font-semibold uppercase tracking-widest"
           >
             <span class="live-dot" aria-hidden="true"></span>
-            Formation en intelligence artificielle
+            Formation IA à distance
           </p>
           <h1
             class="hero-in mt-3 max-w-[680px] text-4xl font-semibold leading-[1.05] tracking-tight text-balance md:text-5xl lg:text-6xl"
@@ -178,7 +189,8 @@ const faq = [
             Apprenez à utiliser <span class="hl">l'IA</span> dans votre métier
           </h1>
           <p class="hero-in mt-3 max-w-[560px] text-lg text-[#333333]" style="--d:160ms">
-            Laissez votre numéro : nous vous envoyons le programme adapté sur WhatsApp.
+            En direct avec un formateur, depuis n'importe quelle ville du Maroc. Laissez votre numéro : nous vous
+            envoyons le programme adapté sur WhatsApp.
           </p>
           <ul class="mt-5 grid gap-2.5 text-base font-medium max-lg:hidden" role="list">
             {

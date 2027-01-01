@@ -11,10 +11,10 @@ import { ph, visible } from '~/utils/placeholders';
 import { breadcrumbSchema } from '~/utils/schema';
 
 const metadata = {
-  title: 'Contact et inscription : formation IA à Casablanca | Nova',
+  title: 'Contact et inscription : formation IA à distance | Nova',
   ignoreTitleTemplate: true,
   description:
-    'Contactez Nova Inteligencia Group à Casablanca pour vous inscrire à une formation intelligence artificielle ou demander un devis IA pour entreprise.',
+    "Inscrivez-vous à une formation IA à distance depuis n'importe quelle ville du Maroc, ou demandez un devis pour votre entreprise : Nova vous répond.",
   openGraph: { images: [{ url: '~/assets/images/og/contact.png', width: 1200, height: 630 }] },
 };
 
@@ -32,7 +32,7 @@ const c = SITE_CONFIG.contact;
   <PageHero
     tagline="Contact"
     title="Parlons de votre projet de formation"
-    subtitle="Inscription, renseignements ou devis entreprise : notre équipe vous répond."
+    subtitle="Inscription, renseignements ou devis entreprise : notre équipe vous répond. Les formations se suivent à distance, depuis n'importe quelle ville du Maroc."
     crumbs={[{ text: 'Contact' }]}
   />
 
@@ -51,7 +51,10 @@ const c = SITE_CONFIG.contact;
           <ul class="space-y-4 text-default">
             <li class="flex gap-3">
               <Icon name="tabler:map-pin" class="mt-0.5 h-5 w-5 shrink-0 text-secondary" />
-              <address class="not-italic">{c.address.street}<br />{c.address.city}, {c.address.countryName}</address>
+              <div>
+                <address class="not-italic">{c.address.street}<br />{c.address.city}, {c.address.countryName}</address>
+                <p class="mt-1 text-sm text-muted">Siège de Nova. Les formations se suivent à distance.</p>
+              </div>
             </li>
             <li class="flex gap-3">
               <Icon name="tabler:mail" class="mt-0.5 h-5 w-5 shrink-0 text-secondary" />

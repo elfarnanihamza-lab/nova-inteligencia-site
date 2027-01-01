@@ -41,8 +41,9 @@ programme:
       - 'Workflow simple'
       - 'Mini-projet appliqué avec méthode de vérification'
 public: 'Doctorants et jeunes chercheurs, toutes disciplines'
+modalites: 'À distance, en direct avec un formateur'
 aValider: []
 order: 3.6
-seoTitle: 'Formation IA pour les doctorants à Casablanca | Nova'
-seoDescription: 'Formation IA pour doctorants à Casablanca : recherche documentaire, veille, assistant de recherche et suivi de thèse, avec esprit critique.'
+seoTitle: 'Formation IA pour les doctorants à distance au Maroc | Nova'
+seoDescription: 'Formation IA à distance, en direct, pour doctorants : recherche documentaire, veille, assistant de recherche et suivi de thèse, avec esprit critique.'
 ---

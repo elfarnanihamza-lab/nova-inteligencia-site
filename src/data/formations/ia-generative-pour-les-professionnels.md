@@ -44,8 +44,9 @@ programme:
     points:
       - 'Mini-outil, prototype ou automatisation simple'
 public: 'Professionnels de tous secteurs, salariés, indépendants et dirigeants, sans profil technique'
+modalites: 'À distance, en direct avec un formateur'
 aValider: []
 order: 3.4
-seoTitle: 'Formation IA pour les professionnels à Casablanca | Nova'
-seoDescription: 'Formation IA générative pour les professionnels à Casablanca : prompts, assistants personnalisés et automatisation, sans profil technique.'
+seoTitle: 'Formation IA pour les professionnels à distance | Nova'
+seoDescription: 'Formation IA générative à distance, en direct, pour les professionnels : prompts, assistants personnalisés et automatisation, sans profil technique.'
 ---

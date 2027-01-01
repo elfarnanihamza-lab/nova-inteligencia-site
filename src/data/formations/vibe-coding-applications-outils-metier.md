@@ -10,8 +10,9 @@ outils:
   - 'Vercel'
   - 'n8n'
 public: 'Freelances, startups, porteurs de projet'
+modalites: 'À distance, en direct avec un formateur'
 featured: true
 order: 3.3
-seoTitle: 'Formation Vibe Coding : applications | Nova Casablanca'
-seoDescription: 'Formation Vibe Coding à Casablanca : créez une application complète (formulaires, tableaux de bord, base de données) et mettez-la en ligne.'
+seoTitle: 'Formation Vibe Coding à distance : applications | Nova'
+seoDescription: 'Formation Vibe Coding à distance, en direct : créez une application complète (formulaires, tableaux de bord, base de données) et mettez-la en ligne.'
 ---

@@ -84,7 +84,7 @@ programme:
     points: ['Point A', 'Point B']
 public: "À qui s'adresse la formation"
 duree: '2 jours (14 h)'
-modalites: 'Présentiel à Casablanca'
+modalites: 'À distance, en direct avec un formateur'
 prerequis: 'Aucun'
 formateur: 'Nom du formateur'
 prochaineSession: '12 janvier 2027'

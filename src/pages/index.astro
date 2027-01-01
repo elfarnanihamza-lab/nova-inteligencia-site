@@ -13,10 +13,10 @@ import { priceKind } from '~/utils/placeholders';
 import { SITE_CONFIG, SPHERES, CATEGORIES } from '~/site.config';
 
 const metadata = {
-  title: 'Formation IA à Casablanca | Nova Inteligencia Group',
+  title: 'Formation IA à distance au Maroc | Nova Inteligencia Group',
   ignoreTitleTemplate: true,
   description:
-    'Centre de formation à Casablanca : intelligence artificielle, automatisation, marketing digital et vibe coding, pour particuliers et entreprises.',
+    'Formations à distance, en direct avec un formateur : intelligence artificielle, automatisation, marketing digital et vibe coding, partout au Maroc.',
   openGraph: { images: [{ url: '~/assets/images/og/accueil.png', width: 1200, height: 630 }] },
 };
 
@@ -77,13 +77,18 @@ const steps = [
 
 const faq = [
   {
+    question: 'Les formations se suivent-elles à distance ?',
+    answer:
+      "Oui, toutes nos formations se suivent à distance, depuis n'importe quelle ville du Maroc. Les séances ont lieu en visioconférence, en direct avec un formateur, à des horaires fixés. Nous ne proposons pas de séances en présentiel.",
+  },
+  {
     question: 'Quelles formations en intelligence artificielle proposez-vous ?',
     answer:
       "Des formations en intelligence artificielle (Claude et ChatGPT, agents IA et automatisation), en marketing digital et en vibe coding, des formations d'IA par métier (droit, finance, recherche, architecture), des programmes d'entrepreneuriat et d'innovation, et une IA Junior Academy.",
   },
   {
     question: 'Où se trouve Nova Inteligencia Group ?',
-    answer: `Nous sommes situés au ${SITE_CONFIG.contact.address.street}, ${SITE_CONFIG.contact.address.city}, ${SITE_CONFIG.contact.address.countryName}.`,
+    answer: `Notre siège se trouve au ${SITE_CONFIG.contact.address.street}, ${SITE_CONFIG.contact.address.city}, ${SITE_CONFIG.contact.address.countryName}. Les formations, elles, se suivent à distance.`,
   },
   {
     question: 'Combien coûte une formation ?',
@@ -114,7 +119,7 @@ const faq = [
         <p
           class="hero-fade inline-block bg-[#e4f84a] px-2 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#111111]"
         >
-          École d'IA · Casablanca
+          Formation IA à distance
         </p>
         <h1
           id="hero-title"
@@ -123,8 +128,9 @@ const faq = [
           Apprenez l'IA.<br /><span class="mt-1 inline-block bg-[#e4f84a] px-2 leading-[1.05]">Tout de suite.</span>
         </h1>
         <p class="hero-in mt-7 max-w-lg text-lg leading-relaxed text-[#333333] text-pretty" style="--d:60ms">
-          Nova Inteligencia Group est un centre de formation à Casablanca en intelligence artificielle, marketing
-          digital et vibe coding, pour particuliers et entreprises. {all.length} programmes, du premier prompt au projet professionnel.
+          Nova Inteligencia Group est un centre de formation en intelligence artificielle, marketing digital et vibe
+          coding, pour particuliers et entreprises. {all.length} programmes à distance, en direct avec un formateur, depuis
+          n'importe quelle ville du Maroc.
         </p>
         <div class="hero-in mt-8 flex flex-wrap items-center gap-4" style="--d:120ms">
           <a href="/formations" class="btn-primary">
@@ -527,9 +533,12 @@ const faq = [
         </h2>
         <p class="mt-4 text-lg leading-relaxed text-[#333333]">
           Laissez-nous vos coordonnées et le programme qui vous intéresse : nous vous rappelons pour confirmer les
-          dates, le format et le tarif.
+          dates, les horaires et le tarif.
         </p>
         <ul class="mt-8 space-y-3 text-[#111111]">
+          <li class="flex items-center gap-3">
+            <Icon name="tabler:square-check" class="h-5 w-5" aria-hidden="true" /> À distance, en direct avec un formateur
+          </li>
           <li class="flex items-center gap-3">
             <Icon name="tabler:square-check" class="h-5 w-5" aria-hidden="true" /> Sans engagement
           </li>

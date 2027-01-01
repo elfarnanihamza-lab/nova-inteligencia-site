@@ -45,8 +45,9 @@ programme:
       - 'Confidentialité des données'
       - 'Validation humaine'
 public: 'Experts-comptables, comptables, DAF, contrôleurs de gestion, auditeurs, analystes et responsables de trésorerie'
+modalites: 'À distance, en direct avec un formateur'
 aValider: []
 order: 3.7
-seoTitle: 'Formation IA pour la finance à Casablanca | Nova'
-seoDescription: 'Formation IA pour experts-comptables, DAF et contrôleurs de gestion à Casablanca : reportings, analyses, assistants et automatisation.'
+seoTitle: 'Formation IA pour la finance à distance au Maroc | Nova'
+seoDescription: 'Formation IA à distance, en direct, pour experts-comptables, DAF et contrôleurs de gestion : reportings, analyses, assistants et automatisation.'
 ---

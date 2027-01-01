@@ -67,7 +67,7 @@ const photo = FORMATION_ALT[entry.id]
   : CATEGORY_PHOTO[d.categorie];
 
 const metadata = {
-  title: d.seoTitle ?? `${d.title} — formation à Casablanca`,
+  title: d.seoTitle ?? `${d.title} — formation à distance`,
   ignoreTitleTemplate: true,
   description: d.seoDescription ?? d.resume,
   openGraph: { images: [{ url: `~/assets/images/og/formation-${entry.id}.png`, width: 1200, height: 630 }] },
@@ -118,6 +118,7 @@ const signup = `/contact?formation=${entry.id}#formulaire`;
   <PageHero
     tagline={cat.label}
     title={d.title}
+    subtitle={hasPh(d.modalites) ? undefined : d.modalites}
     crumbs={[{ text: 'Formations', href: '/formations' }, { text: d.title }]}
   />
 

@@ -12,8 +12,9 @@ outils:
   - 'Google Ads'
   - 'Claude'
 public: 'Media buyers, e-commerçants, agences'
+modalites: 'À distance, en direct avec un formateur'
 featured: true
 order: 3.1
-seoTitle: 'Formation Media Buying et ROAS à Casablanca | Nova'
-seoDescription: "Formation Media Buying à Casablanca : tracking, analyse du ROAS, montée en budget et production de créatifs plus rapide avec l'IA."
+seoTitle: 'Formation Media Buying et ROAS à distance au Maroc | Nova'
+seoDescription: "Formation Media Buying à distance, en direct : tracking, analyse du ROAS, montée en budget et production plus rapide de vos créatifs avec l'IA."
 ---

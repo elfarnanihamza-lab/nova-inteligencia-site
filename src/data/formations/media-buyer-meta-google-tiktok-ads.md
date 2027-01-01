@@ -12,8 +12,9 @@ outils:
   - 'Claude'
   - 'ChatGPT'
 public: 'Futurs media buyers, indépendants, marketeurs'
+modalites: 'À distance, en direct avec un formateur'
 featured: true
 order: 3
-seoTitle: 'Formation Media Buyer à Casablanca | Nova'
-seoDescription: 'Formation Media Buyer à Casablanca : Meta, Google et TikTok Ads, suivi des conversions et création de vos visuels, textes et vidéos publicitaires.'
+seoTitle: 'Formation Media Buyer à distance : Meta, Google, TikTok Ads'
+seoDescription: 'Formation Media Buyer à distance, en direct : Meta, Google et TikTok Ads, suivi des conversions, création de vos visuels, textes et vidéos publicitaires.'
 ---

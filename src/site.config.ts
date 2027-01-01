@@ -37,9 +37,14 @@ export const FOOTER_VARIANT: 'nuit' | 'indigo' = import.meta.env.PUBLIC_FOOTER_V
  */
 export const ANNOUNCEMENT = {
   enabled: true,
-  id: 'defilant-2026-b',
+  id: 'defilant-2027-a',
   /** Messages qui défilent en boucle (chacun avec son lien). */
   items: [
+    {
+      text: 'Formations à distance, en direct avec un formateur, partout au Maroc.',
+      cta: 'Voir les formations',
+      href: '/formations',
+    },
     {
       text: "IA Junior Academy : une première approche de l'IA pour les 5 à 17 ans.",
       cta: 'Découvrir',
@@ -80,7 +85,7 @@ export const SITE_CONFIG = {
   shortName: 'Nova',
   slogan: "L'excellence académique à l'ère digitale",
   description:
-    'Nova Inteligencia Group est un centre de formation en intelligence artificielle, stratégie digitale et leadership entrepreneurial basé à Casablanca, au Maroc.',
+    'Nova Inteligencia Group est un centre de formation en intelligence artificielle, stratégie digitale et leadership entrepreneurial basé à Casablanca, au Maroc. Les formations se suivent à distance, en direct avec un formateur.',
   /**
    * URL publique du site (sans slash final) : reprise de `site` (src/config.yaml), que la variable de build
    * SITE_URL peut remplacer (ex. URL de démonstration Vercel). À confirmer avec le nom de domaine définitif.

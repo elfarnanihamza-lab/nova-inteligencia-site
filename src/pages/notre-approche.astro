@@ -12,10 +12,10 @@ import { breadcrumbSchema } from '~/utils/schema';
 import { formationHref, categoryHref } from '~/utils/formation-links';
 
 const metadata = {
-  title: 'À propos de Nova Inteligencia Group, centre IA à Casablanca',
+  title: 'À propos de Nova Inteligencia Group, formation IA à distance',
   ignoreTitleTemplate: true,
   description:
-    "Nova Inteligencia Group, centre de formation en intelligence artificielle à Casablanca : mission, vision et valeurs d'une IA responsable au Maroc.",
+    "Nova Inteligencia Group, basé à Casablanca, forme à distance à l'intelligence artificielle : mission, vision et valeurs d'une IA responsable au Maroc.",
   openGraph: { images: [{ url: '~/assets/images/og/a-propos.png', width: 1200, height: 630 }] },
 };
 
@@ -177,7 +177,11 @@ const audiences = [
     </div>
   </Section>
 
-  <Section tagline="Pour qui ?" title="Des formations pour chaque étape du parcours">
+  <Section
+    tagline="Pour qui ?"
+    title="Des formations pour chaque étape du parcours"
+    subtitle="Toutes se suivent à distance, en direct avec un formateur, depuis n'importe quelle ville du Maroc."
+  >
     <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-5" role="list">
       {
         audiences.map((a) => (

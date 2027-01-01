@@ -14,10 +14,10 @@ programme:
   - titre: "Mise en pratique de l'IA"
     points: ['3 étapes — détail : [À COMPLÉTER]']
   - titre: 'Modules suivants : [À COMPLÉTER]'
-modalites: "Inscription sur le site et via l'application mobile — format (présentiel / en ligne) : [À COMPLÉTER]"
+modalites: 'À distance, en direct avec un formateur'
 aValider: [objectifs]
 featured: true
 order: 12
-seoTitle: 'Formation innovation et IA gratuite à Casablanca | Nova IA'
-seoDescription: "Programme gratuit sur l'innovation, l'intelligence artificielle et les solutions technologiques à Casablanca : bases de l'IA et mise en pratique."
+seoTitle: 'Formation innovation et IA gratuite, à distance | Nova'
+seoDescription: "Programme gratuit à distance sur l'innovation, l'intelligence artificielle et les solutions technologiques : bases de l'IA et mise en pratique."
 ---

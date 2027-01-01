@@ -13,10 +13,10 @@ import { formationHref, categoryHref } from '~/utils/formation-links';
 import { Icon } from 'astro-icon/components';
 
 const metadata = {
-  title: 'Formations IA, marketing digital et vibe coding au Maroc',
+  title: 'Formations à distance : IA, marketing digital, vibe coding',
   ignoreTitleTemplate: true,
   description:
-    'Catalogue Nova à Casablanca : Claude, ChatGPT, agents IA, Media Buying, vibe coding, entrepreneuriat et IA pour les enfants.',
+    'Formations à distance, en direct avec un formateur : Claude, ChatGPT, agents IA, Media Buying, vibe coding, entrepreneuriat et IA pour les enfants.',
   openGraph: { images: [{ url: '~/assets/images/og/formations.png', width: 1200, height: 630 }] },
 };
 
@@ -71,7 +71,7 @@ const freeTotal = formations.filter((f) => priceKind(f.data.prix, f.data.devise)
   <PageHero
     tagline="Catalogue"
     title="Nos formations en IA, marketing digital et vibe coding"
-    subtitle="Utiliser l'IA, automatiser, lancer des campagnes, créer des sites et des applications : choisissez selon votre objectif."
+    subtitle="Utiliser l'IA, automatiser, lancer des campagnes, créer des sites et des applications : choisissez selon votre objectif. Toutes nos formations se suivent à distance, en direct avec un formateur."
     crumbs={[{ text: 'Formations' }]}
   />
 
